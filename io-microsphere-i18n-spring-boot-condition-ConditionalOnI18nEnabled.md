@@ -23,7 +23,7 @@ public @interface ConditionalOnI18nEnabled
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.0-SNAPSHOT`
+- **Current Project Version:** `0.2.1-SNAPSHOT`
 
 ## Version Compatibility
 
