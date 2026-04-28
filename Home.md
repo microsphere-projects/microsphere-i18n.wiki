@@ -4,7 +4,7 @@ Welcome to the **Microsphere Internationalisation** wiki! This documentation is 
 
 ## Project Information
 
-- **Current Version:** `0.2.1-SNAPSHOT`
+- **Current Version:** `0.2.4-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-i18n](https://github.com/microsphere-projects/microsphere-i18n)
