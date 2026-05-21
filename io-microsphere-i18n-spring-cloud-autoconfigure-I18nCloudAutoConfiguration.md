@@ -25,7 +25,7 @@ public class I18nCloudAutoConfiguration
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.6-SNAPSHOT`
+- **Current Project Version:** `0.2.7-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -65,6 +65,14 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.i18n.spring.cloud.autoconfigure.I18nCloudAutoConfiguration;
 ```
+
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `i18nFeatures` |  |
 
 ---
 
