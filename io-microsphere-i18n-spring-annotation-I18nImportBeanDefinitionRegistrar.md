@@ -16,7 +16,7 @@ when `EnableI18n` is present.
 ### Declaration
 
 ```java
-class I18nImportBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, EnvironmentAware
+class I18nImportBeanDefinitionRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableI18n>
 ```
 
 **Author:** Mercy
@@ -24,7 +24,7 @@ class I18nImportBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.12-SNAPSHOT`
+- **Current Project Version:** `0.2.13-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -66,15 +66,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.i18n.spring.annotation.I18nImportBeanDefinitionRegistrar;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `registerBeanDefinitions` |  |
-| `setEnvironment` |  |
 
 ## See Also
 
