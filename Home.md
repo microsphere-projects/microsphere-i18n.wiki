@@ -4,7 +4,7 @@ Welcome to the **Microsphere Internationalisation** wiki! This documentation is 
 
 ## Project Information
 
-- **Current Version:** `0.2.13-SNAPSHOT`
+- **Current Version:** `0.2.14-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-i18n](https://github.com/microsphere-projects/microsphere-i18n)
@@ -96,7 +96,7 @@ Welcome to the **Microsphere Internationalisation** wiki! This documentation is 
 
 **`io.microsphere.i18n.spring.boot.condition`**
 
-- 🏷️ [ConditionalOnI18nEnabled](io-microsphere-i18n-spring-boot-condition-ConditionalOnI18nEnabled) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnI18nAvailiable](io-microsphere-i18n-spring-boot-condition-ConditionalOnI18nAvailiable) - Annotation - Since 1.0.0
 
 ### microsphere-i18n-spring-cloud
 

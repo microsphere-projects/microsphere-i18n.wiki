@@ -1,12 +1,12 @@
-# ConditionalOnI18nEnabled
+# ConditionalOnI18nAvailiable
 
 **Type:** `Annotation` | **Module:** `microsphere-i18n-spring-boot` | **Package:** `io.microsphere.i18n.spring.boot.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-i18n-spring-boot/src/main/java/io/microsphere/i18n/spring/boot/condition/ConditionalOnI18nEnabled.java`](https://github.com/microsphere-projects/microsphere-i18n/blob/main/microsphere-i18n-spring-boot/src/main/java/io/microsphere/i18n/spring/boot/condition/ConditionalOnI18nEnabled.java)
+> **Source:** [`microsphere-i18n-spring-boot/src/main/java/io/microsphere/i18n/spring/boot/condition/ConditionalOnI18nAvailiable.java`](https://github.com/microsphere-projects/microsphere-i18n/blob/main/microsphere-i18n-spring-boot/src/main/java/io/microsphere/i18n/spring/boot/condition/ConditionalOnI18nAvailiable.java)
 
 ## Overview
 
-`Conditional @Conditional` that checks whether I18n is enabled.
+`Conditional @Conditional` that checks whether I18n is availiable.
 Combines class presence checks and property condition (`microsphere.i18n.enabled`).
 
 ### Example Usage
@@ -15,7 +15,7 @@ Combines class presence checks and property condition (`microsphere.i18n.enabled
 ### Declaration
 
 ```java
-public @interface ConditionalOnI18nEnabled
+public @interface ConditionalOnI18nAvailiable
 ```
 
 **Author:** Mercy
@@ -23,7 +23,7 @@ public @interface ConditionalOnI18nEnabled
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.13-SNAPSHOT`
+- **Current Project Version:** `0.2.14-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -38,7 +38,7 @@ This component is tested and compatible with the following Java versions:
 ## Examples
 
 ```java
-@ConditionalOnI18nEnabled
+@ConditionalOnI18nAvailiable
   @Configuration
   public class MyI18nConfig {
       // Only activated when i18n core and spring modules are on classpath
@@ -65,7 +65,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.i18n.spring.boot.condition.ConditionalOnI18nEnabled;
+import io.microsphere.i18n.spring.boot.condition.ConditionalOnI18nAvailiable;
 ```
 
 ---
