@@ -38,7 +38,7 @@
 
 **i18n-spring-boot**
 
-- [ConditionalOnI18nAvailiable](io-microsphere-i18n-spring-boot-condition-ConditionalOnI18nAvailiable)
+- [ConditionalOnI18nAvailable](io-microsphere-i18n-spring-boot-condition-ConditionalOnI18nAvailable)
 - [I18nAutoConfiguration](io-microsphere-i18n-spring-boot-autoconfigure-I18nAutoConfiguration)
 - [I18nEndpoint](io-microsphere-i18n-spring-boot-actuate-I18nEndpoint)
 - [I18nEndpointAutoConfiguration](io-microsphere-i18n-spring-boot-actuate-autoconfigure-I18nEndpointAutoConfiguration)
