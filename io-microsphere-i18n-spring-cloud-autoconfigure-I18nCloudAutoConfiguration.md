@@ -66,6 +66,14 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.i18n.spring.cloud.autoconfigure.I18nCloudAutoConfiguration;
 ```
 
+## API Reference
+
+### Public Methods
+
+| Method | Description |
+|--------|-------------|
+| `reloadableResourceServiceMessageSourceListener` |  |
+
 ---
 
 *This documentation was auto-generated from the source code of [microsphere-i18n](https://github.com/microsphere-projects/microsphere-i18n).*
