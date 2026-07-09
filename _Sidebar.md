@@ -51,5 +51,5 @@
 **i18n-spring-cloud-server**
 
 - [EnableI18nServer](io-microsphere-i18n-spring-cloud-server-annotation-EnableI18nServer)
-- [I18nServerConfiguration](io-microsphere-i18n-spring-cloud-server-annotation-I18nServerConfiguration)
+- [I18nServerAutoConfiguration](io-microsphere-i18n-spring-cloud-server-autoconfigure-I18nServerAutoConfiguration)
 - [I18nServerController](io-microsphere-i18n-spring-cloud-server-controller-I18nServerController)

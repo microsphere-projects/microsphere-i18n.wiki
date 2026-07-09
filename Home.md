@@ -113,7 +113,10 @@ Welcome to the **Microsphere Internationalisation** wiki! This documentation is 
 **`io.microsphere.i18n.spring.cloud.server.annotation`**
 
 - 🏷️ [EnableI18nServer](io-microsphere-i18n-spring-cloud-server-annotation-EnableI18nServer) - Annotation - Since 1.0.0
-- 📦 [I18nServerConfiguration](io-microsphere-i18n-spring-cloud-server-annotation-I18nServerConfiguration) - Class - Since 1.0.0
+
+**`io.microsphere.i18n.spring.cloud.server.autoconfigure`**
+
+- 📦 [I18nServerAutoConfiguration](io-microsphere-i18n-spring-cloud-server-autoconfigure-I18nServerAutoConfiguration) - Class - Since 1.0.0
 
 **`io.microsphere.i18n.spring.cloud.server.controller`**
 

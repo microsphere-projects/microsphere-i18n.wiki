@@ -1,12 +1,12 @@
-# I18nServerConfiguration
+# I18nServerAutoConfiguration
 
-**Type:** `Class` | **Module:** `microsphere-i18n-spring-cloud-server` | **Package:** `io.microsphere.i18n.spring.cloud.server.annotation` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-i18n-spring-cloud-server` | **Package:** `io.microsphere.i18n.spring.cloud.server.autoconfigure` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-i18n-spring-cloud-server/src/main/java/io/microsphere/i18n/spring/cloud/server/annotation/I18nServerConfiguration.java`](https://github.com/microsphere-projects/microsphere-i18n/blob/main/microsphere-i18n-spring-cloud-server/src/main/java/io/microsphere/i18n/spring/cloud/server/annotation/I18nServerConfiguration.java)
+> **Source:** [`microsphere-i18n-spring-cloud-server/src/main/java/io/microsphere/i18n/spring/cloud/server/autoconfigure/I18nServerAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-i18n/blob/main/microsphere-i18n-spring-cloud-server/src/main/java/io/microsphere/i18n/spring/cloud/server/autoconfigure/I18nServerAutoConfiguration.java)
 
 ## Overview
 
-The Configuration Class for I18n Server that discovers services via `DiscoveryClient`
+The Auto-Configuration Class for I18n Server that discovers services via `DiscoveryClient`
 and builds `PropertySourcesServiceMessageSource` instances for each service.
 
 ### Example Usage
@@ -18,7 +18,7 @@ and builds `PropertySourcesServiceMessageSource` instances for each service.
 ### Declaration
 
 ```java
-public class I18nServerConfiguration
+public class I18nServerAutoConfiguration
 ```
 
 **Author:** Mercy
@@ -65,7 +65,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.i18n.spring.cloud.server.annotation.I18nServerConfiguration;
+import io.microsphere.i18n.spring.cloud.server.autoconfigure.I18nServerAutoConfiguration;
 ```
 
 ## API Reference
@@ -74,7 +74,7 @@ import io.microsphere.i18n.spring.cloud.server.annotation.I18nServerConfiguratio
 
 | Method | Description |
 |--------|-------------|
-| `lazyCompositeServiceMessageSource` | Creates a lazy `CompositeServiceMessageSource` bean populated on application start. |
+| `lazyCompositeServiceMessageSource` | The bean name of `#lazyCompositeServiceMessageSource()` |
 | `onApplicationStartedEvent` |  |
 
 ### Method Details
@@ -85,7 +85,9 @@ import io.microsphere.i18n.spring.cloud.server.annotation.I18nServerConfiguratio
 public CompositeServiceMessageSource lazyCompositeServiceMessageSource()
 ```
 
-Creates a lazy `CompositeServiceMessageSource` bean populated on application start.
+The bean name of `#lazyCompositeServiceMessageSource()`
+/
+public static final String LAZY_COMPOSITE_SERVICEMESSAGE_SOURCE_BEAN_NAME = "lazyCompositeServiceMessageSource";
 
 ## See Also
 
