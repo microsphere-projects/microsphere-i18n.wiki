@@ -65,6 +65,12 @@ CompositeServiceMessageSource composite = new CompositeServiceMessageSource(
       Arrays.asList(EmptyServiceMessageSource.INSTANCE, new DefaultServiceMessageSource("test")));
 ```
 
+```java
+CompositeServiceMessageSource composite = new CompositeServiceMessageSource();
+  Set<Locale> locales = composite.getDefaultSupportedLocales();
+  // returns [Simplified Chinese, English] by default
+```
+
 #### `setServiceMessageSources`
 
 ```java
@@ -100,7 +106,7 @@ import io.microsphere.i18n.CompositeServiceMessageSource;
 | Method | Description |
 |--------|-------------|
 | `getDefaultSupportedLocales` | Constructs an empty `CompositeServiceMessageSource`. |
-| `getSource` |  |
+| `getSource` | Gets the source identifier of this composite message source. |
 | `setServiceMessageSources` | Sets and sorts the list of composited `ServiceMessageSource` instances. |
 | `reload` |  |
 | `reload` |  |
@@ -138,6 +144,14 @@ Constructs a `CompositeServiceMessageSource` with the given list of message sour
 <pre>`CompositeServiceMessageSource composite = new CompositeServiceMessageSource(
       Arrays.asList(EmptyServiceMessageSource.INSTANCE, new DefaultServiceMessageSource("test")));
 `</pre>
+
+#### `getSource`
+
+```java
+public String getSource()
+```
+
+Gets the source identifier of this composite message source.
 
 #### `setServiceMessageSources`
 
